@@ -1,0 +1,42 @@
+/* Skybound Courier — the page around the canvas: a dark ramp at dawn, the game
+   framed like a cockpit window, scaled to whatever screen it opens on. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1420;
+  color: #f6f1e7;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+  background: radial-gradient(1200px 600px at 50% -10%, #274b8f 0%, #0a1420 62%);
+}
+
+canvas#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border: 2px solid #f2b544;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  background: #22386e;
+  touch-action: none;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  color: #cfe0f2;
+  text-align: center;
+}
