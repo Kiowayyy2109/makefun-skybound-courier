@@ -1,5 +1,11 @@
 # Skybound Courier — Meridian Air
 
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Kiowayyy2109/makefun-skybound-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Kiowayyy2109/makefun-skybound-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+
+Entered on [make.fun](https://make.fun/?ref=CHRW-KCFF&utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057) — see the [bounty page](https://make.fun/bounty/best-flight-game-20261126-0057).
+
 A dawn mail run across an island chain, flown in a desktop browser. One sortie:
 take off from the departure strip, thread **seven golden rings**, drop a mail
 parcel over each of **three villages**, keep the little red aeroplane out of the
